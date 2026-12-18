@@ -1,0 +1,22 @@
+{
+  "name": "Obsidian Gold",
+  "dataColors": [
+    "#F5B700",
+    "#D95D1E",
+    "#E5E0D5",
+    "#B45309",
+    "#78716C",
+    "#FBBF24"
+  ],
+  "background": "#0A0A0C",
+  "foreground": "#E5E0D5",
+  "tableAccent": "#F5B700",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#141417" } }, "transparency": 0 }],
+        "border": [{ "color": { "solid": { "color": "#262420" } }, "show": true, "radius": 8 }]
+      }
+    }
+  }
+}
